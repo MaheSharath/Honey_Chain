@@ -1,0 +1,26 @@
+{
+  "name": "honey-chain-contracts",
+  "version": "1.0.0",
+  "description": "Honey Chain Solidity smart contracts, deployment scripts, and Hardhat test suite",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "deploy:inmemory": "hardhat run scripts/deploy.ts",
+    "seed:local": "hardhat run scripts/seed.ts --network localhost",
+    "seed": "hardhat run scripts/seed.ts --network localhost"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@types/chai": "^4.3.16",
+    "@types/mocha": "^10.0.7",
+    "@types/node": "^22.5.0",
+    "hardhat": "^2.22.18",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.1.0"
+  }
+}
